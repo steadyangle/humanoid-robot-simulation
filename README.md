@@ -98,4 +98,4 @@ I replaced everything a real robot could not know, such as its exact place in th
 
 I designed the system and directed AI coding agents through design, review and testing.
 
-The source code is private. I am happy to walk through it on a call.
+The source code is private. I am happy to walk through it on a call. Email me at [steadyangle@gmail.com](mailto:steadyangle@gmail.com).
