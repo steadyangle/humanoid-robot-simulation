@@ -2,7 +2,7 @@
 
 A simulated 35 kg humanoid robot that keeps its own balance, and takes a step to catch itself when a push is too strong to stand through.
 
-<picture><source type="image/avif" srcset="media/same-push-two-robots.avif"><img src="media/same-push-two-robots.webp" alt="Two identical simulated robots take the same push from behind. With stepping off, the robot falls on its face. With stepping on, it takes a long step, catches itself and stands back up."></picture>
+<picture><source type="image/avif" srcset="media/same-push-two-robots.avif"><img src="media/same-push-two-robots.webp" alt="Two identical simulated robots take the same push from behind. With stepping off, the robot tips over, twists and ends up on its back. With stepping on, it takes a long step, catches itself and stands back up."></picture>
 
 *The same 200 N push from behind, about 45 pounds of force for a tenth of a second. Each robot is one continuous simulation run at normal speed. I ran this 12 times each way, six from behind and six from the front. The motion comes straight from the simulation, and the pictures are rendered in Blender.*
 
@@ -18,7 +18,7 @@ This is for teams that build robots with legs. A humanoid that works near people
 - It balances using only what it could sense on board: the tilt of its body, and the position and speed of its joints.
 - It has 61 joints and 43 motors.
 
-<picture><source type="image/avif" srcset="media/six-pushes.avif"><img src="media/six-pushes.webp" alt="The simulated robot is pushed six times, one second apart, from the front, its left, the back, its right, the back right and the front again. It steps to catch itself each time and ends standing."></picture>
+<picture><source type="image/avif" srcset="media/six-pushes.avif"><img src="media/six-pushes.webp" alt="A yellow hand pushes the simulated robot six times, one second apart, from the front, its left, the back, its right, the back right and the front again. Its eyes widen at each push. It steps to catch itself each time and ends standing, with smiling eyes."></picture>
 
 *Six pushes, one second apart, each between 180 N and 210 N (40 to 47 pounds of force). It takes six steps and ends standing still.*
 
